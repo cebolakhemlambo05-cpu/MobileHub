@@ -7,7 +7,7 @@
     bases.push('http://localhost:3002');        // first priority
   }
   // Then add the configured URL (if any) or fallback
-  const configured = window.MOBILEHUB_API_URL || 'https://just-cell-it.onrender.com';
+  const configured = window.MOBILEHUB_API_URL || 'https://mobilehub-3awo.onrender.com';
   if (configured && !bases.includes(configured)) bases.push(configured);
 
   // Add other common local ports (just in case)
